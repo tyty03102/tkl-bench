@@ -1,5 +1,5 @@
 /**
- * Rough US prices for a TKL, read off shop pages on 23 December 2026. Before tax and shipping.
+ * Rough US prices for a TKL, looked up on 23 December 2026, before tax and shipping. All from shop pages, except MT3 and POM keycaps (search listings).
  * "looked up" means a shop listed that part, or its closest equal, at about this price that day, in stock or not.
  * "estimate" means nobody I checked sells it as such, and the comment says what the number was worked out from.
  * Prices drift, so treat them as a guide and refresh this file now and then. The interface only ever shows "~$".
