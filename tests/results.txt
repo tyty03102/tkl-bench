@@ -1,0 +1,147 @@
+
+== caps.ts passed
+130 keycap shapes, 0 with folded faces
+
+== prices.ts passed
+Creamy   ~$384
+Thocky   ~$440
+Clacky   ~$283
+Marbly   ~$361
+Stock    ~$151
+Woody    ~$404
+ok   every option has a price
+
+== parts.ts passed
+ok   Tape mod, 2 layers, empty case                highs above 2 kHz                      -3.2 dB > -4.3 dB    (-1.2 dB)
+ok   Tape mod, 2 layers, same                      pitch centre                           1625 Hz > 1275 Hz    (-350 Hz)
+ok   Case foam (Poron)                             hollow ring, 80-600 Hz                   62 ms > 38 ms      (-24 ms)
+ok   Case foam on aluminum                         hollow ring, 80-600 Hz                   66 ms > 43 ms      (-22 ms)
+ok   PC plate > brass plate                        highs above 4 kHz                     -10.8 dB > -8.7 dB    (+2.1 dB)
+ok   PC plate > brass plate, same                  pitch centre                           1600 Hz > 1989 Hz    (+389 Hz)
+ok   Thin ABS > thick PBT                          pitch centre                           2300 Hz > 1716 Hz    (-584 Hz)
+ok   Thin ABS > thick PBT (Black, both recorded)   pitch centre                           2491 Hz > 2125 Hz    (-366 Hz)
+ok   Lube                                          scratch before landing, 2-12 kHz      -21.0 dB > -32.7 dB   (-11.7 dB)
+ok   Lube                                          spring ping, 2-7 kHz, 60-160 ms       -30.0 dB > -38.8 dB   (-8.8 dB)
+ok   Plate foam (Poron)                            highs above 4 kHz                      -9.3 dB > -10.4 dB   (-1.1 dB)
+ok   PE foam                                       pop, 1-2.2 kHz                         -5.3 dB > -4.7 dB    (+0.7 dB)
+ok   Switch pads (Poron)                           highs above 4 kHz                      -9.3 dB > -9.7 dB    (-0.3 dB)
+ok   Tray mount > gasket                           case and plate ring, 80-900 Hz           63 ms > 56 ms      (-7 ms)
+ok   Tray mount > O-ring                           case and plate ring, 80-900 Hz           63 ms > 59 ms      (-4 ms)
+ok   Aluminum > polycarbonate case                 highs above 4 kHz                      -9.3 dB > -10.4 dB   (-1.1 dB)
+ok   Polycarbonate > acrylic case                  highs above 4 kHz                     -10.4 dB > -9.6 dB    (+0.8 dB)
+ok   ABS > walnut case                             hollow ring, 80-600 Hz                   62 ms > 47 ms      (-15 ms)
+ok   Force break, top-mount aluminum               metal ring, 0.7-4 kHz, 30-90 ms       -28.8 dB > -29.2 dB   (-0.4 dB)
+ok   Brass weight, top-mount aluminum              metal ring, 0.7-4 kHz, 30-90 ms       -27.8 dB > -28.8 dB   (-0.9 dB)
+ok   Films                                         highs above 4 kHz                      -9.1 dB > -9.8 dB    (-0.7 dB)
+ok   Cherry > SA keycaps                           pitch centre                           1716 Hz > 1474 Hz    (-242 Hz)
+ok   Desk mat > bare desk                          thump, 70-180 Hz                       -9.7 dB > -8.8 dB    (+0.9 dB)
+ok   Red > Silent Red                              landing, 1-8 kHz                        8.9 dB > -4.9 dB    (-13.8 dB)
+ok   Cream > lubed Cream                           scratch before landing, 2-12 kHz      -20.5 dB > -35.0 dB   (-14.5 dB)
+ok   Tape does less on a full board                3 layers, highs above 2 kHz: empty -1.3 dB, full of foam -0.4 dB
+ok   Hollow only without case foam                 none 62 ms, EVA 42 ms, Poron 38 ms, silicone 34 ms
+ok   Plate order, highs above 4 kHz                steel -8.5  brass -8.7  alu -9.3  cf -9.6  fr4 -9.8  none -10.5  pom -10.6  pc -10.8
+ok   Stabilizer rattle only on the big keys        letters identical: true; Space +7 dB, Enter +4 dB, ShiftLeft +6 dB, ShiftRight +8 dB, Backspace +7 dB
+ok   Big keys sound different from letters         letter to letter 4.0 dB; Space 5.5, Enter 5.4, ShiftLeft 7.1, ShiftRight 5.8, Backspace 6.2
+ok   Return sounds different from landing          4.0 dB apart, -6.0 dB quieter
+ok   Repeats of one key vary slightly              waveform match -0.04 0.30 0.28 0.20 (1 = same), loudness spread 2.0 dB
+
+== holdout.ts passed
+switch (hidden)          modeled from            event    pitch real>model Hz (st)   brightness dB       decay ms        spectrum err dB (unmodeled) | on a full board: st, dB, ms, dB
+Cherry MX Red            Cherry MX Brown         press     2280 > 2888 (  4.1)    -8.3 >  -7.3 (  1.0)   13 > 8  ( -6)   3.6 (4.4) | 4.9, 3.0, -6, 3.9
+Cherry MX Red            Cherry MX Brown         release   1903 > 3227 (  9.1)    -9.5 >  -4.7 (  4.9)   15 > 12 ( -3)   4.7 (4.7) | 8.4, 6.4, -2, 6.3
+Cherry MX Black          Cherry MX Red           press     2569 > 2779 (  1.4)    -8.3 >  -6.0 (  2.3)   16 > 13 ( -3)   1.7 (1.6) | 0.9, -0.4, -6, 2.1
+Cherry MX Black          Cherry MX Red           release   2999 > 2420 ( -3.7)    -4.2 >  -6.3 ( -2.1)   23 > 14 ( -9)   3.2 (3.7) | -3.8, -2.8, -6, 3.8
+Cherry MX Brown          Cherry MX Red           press     3100 > 2660 ( -2.7)    -6.8 >  -6.4 (  0.3)    6 > 13 (  7)   3.7 (4.4) | -3.7, -1.6, 6, 3.8
+Cherry MX Brown          Cherry MX Red           release   3060 > 2482 ( -3.6)    -5.5 >  -6.1 ( -0.6)   10 > 14 (  4)   3.9 (4.7) | -4.0, -1.5, 3, 5.2
+Cherry MX Clear          Cherry MX Black         press     3518 > 2723 ( -4.4)    -3.8 >  -7.0 ( -3.2)   10 > 8  ( -2)   4.1 (4.5) | -4.8, -2.6, -1, 4.1
+Cherry MX Clear          Cherry MX Black         release   4723 > 2935 ( -8.2)    -2.3 >  -4.6 ( -2.3)   12 > 14 (  2)   5.5 (5.9) | -8.7, -2.5, 0, 5.6
+Everglide Oreo           Cherry MX Brown         press     3251 > 2818 ( -2.5)    -5.4 >  -7.8 ( -2.4)    7 > 8  (  1)   4.3 (4.7) | -1.1, -2.8, 1, 4.0
+Everglide Oreo           Cherry MX Brown         release   2683 > 2837 (  1.0)    -5.9 >  -5.4 (  0.6)   10 > 13 (  4)   3.5 (3.8) | -0.4, 0.0, 5, 3.8
+Everglide Crystal Purple Everglide Oreo          press     1983 > 3298 (  8.8)    -8.1 >  -5.8 (  2.3)   12 > 7  ( -5)   5.6 (4.8) | 10.8, 3.6, -4, 6.3
+Everglide Crystal Purple Everglide Oreo          release   1941 > 2884 (  6.9)    -5.6 >  -5.2 (  0.3)   12 > 10 ( -2)   5.5 (4.9) | 6.0, -0.1, -2, 5.2
+Cherry MX Blue           Cherry MX Brown         press     3798 > 3569 ( -1.1)    -4.1 >  -4.9 ( -0.8)   14 > 8  ( -6)   2.6 (2.8) | 1.2, -0.1, -5, 3.8
+Cherry MX Blue           Cherry MX Brown         release   2750 > 3065 (  1.9)    -6.2 >  -5.0 (  1.2)   20 > 13 ( -7)   4.0 (3.7) | 7.7, 0.4, -11, 4.3
+median error, modeled:    pitch 3.7 st, brightness 1.7 dB, decay 3.8 ms, spectrum 3.9 dB
+median error, unmodeled:  pitch 5.4 st, brightness 1.7 dB, decay 5.8 ms, spectrum 4.5 dB
+median error, full board: pitch 4.4 st, brightness 2.1 dB, decay 4.5 ms, spectrum 4.0 dB
+two real recordings of MX Red: pitch 2182 vs 2759 Hz (4.1 st), brightness -0.2 dB, decay -1 ms, spectrum 5.3 dB apart
+two real recordings of MX Black: pitch 2729 vs 1934 Hz (-6.0 st), brightness 2.2 dB, decay 22 ms, spectrum 7.6 dB apart
+
+== real.ts passed
+ok   Leobog Hi75C, Gateron Milky Yellow, PBT, press   tone 3.8 dB off, pitch 2342 Hz real, 2395 here (0.4 st), ring 2.9 dB off
+ok   Leobog Hi75C, Gateron Milky Yellow, PBT, release tone 4.7 dB off, pitch 1916 Hz real, 2036 here (1.1 st), ring 3.2 dB off
+ok   Rainy 75, linear, PBT, press   tone 3.5 dB off, pitch 2495 Hz real, 2361 here (-1.0 st), ring 3.0 dB off
+ok   Rainy 75, linear, PBT, release tone 5.3 dB off, pitch 1917 Hz real, 1878 here (-0.4 st), ring 2.3 dB off
+ok   No steady notes, all 26 switches unlubed, plastic tray, steel plate: median 7.0 dB, worst 9.0 dB (NovelKeys Cream release)
+ok   No steady notes, all 26 switches unlubed, aluminum top mount, no foam: median 7.0 dB, worst 8.9 dB (Cherry MX Blue release)
+ok   No steady notes, all 26 switches unlubed, aluminum gasket, foam: median 7.6 dB, worst 9.6 dB (Cherry MX Clear release)
+ok   No steady notes, all 26 switches unlubed, acrylic O-ring, brass: median 7.3 dB, worst 9.6 dB (Cherry MX Brown release)
+ok   No steady notes, big keys, tuned stabilizers: median 7.1 dB, worst 9.7 dB
+ok   No steady notes, big keys, rattly stabilizers: median 7.3 dB, worst 9.4 dB
+
+== boards.ts passed
+hi75c       press    pitch real 1988 Hz, here 2310 Hz (  2.6 st)   tone 3.1 dB   ring  2.8 dB   deepest keys real +8/+6, here +5/+6 dB
+hi75c       release  pitch real 1845 Hz, here 1946 Hz (  0.9 st)   tone 2.6 dB   ring  3.8 dB   deepest keys real +9/+7, here +7/+12 dB
+rainy       press    pitch real 2477 Hz, here 2308 Hz ( -1.2 st)   tone 4.0 dB   ring  2.7 dB   deepest keys real +5/+12, here +6/+5 dB
+rainy       release  pitch real 1899 Hz, here 1867 Hz ( -0.3 st)   tone 6.0 dB   ring  3.2 dB   deepest keys real +12/+12, here +7/+10 dB
+creamycc0   press    pitch real 1507 Hz, here 2143 Hz (  6.1 st)   tone 6.2 dB   ring 10.5 dB   deepest keys real +11/+8, here +5/+4 dB
+creamycc0   release  pitch real 1059 Hz, here 1863 Hz (  9.8 st)   tone 6.8 dB   ring  7.8 dB   deepest keys real +7/+8, here +6/+11 dB
+k95         press    pitch real 2245 Hz, here 2098 Hz ( -1.2 st)   tone 5.9 dB   ring  2.2 dB   deepest keys real +9/+7, here +6/+5 dB
+k95         release  pitch real 1966 Hz, here 1546 Hz ( -4.2 st)   tone 2.9 dB   ring  2.6 dB   deepest keys real +7/+8, here +11/+14 dB
+leopold     press    pitch real 2023 Hz, here 2358 Hz (  2.6 st)   tone 6.6 dB   ring 10.9 dB   deepest keys real +12/+12, here +5/+11 dB
+leopold     release  pitch real 1692 Hz, here 2844 Hz (  9.0 st)   tone 4.3 dB   ring  8.0 dB   deepest keys real +11/+10, here +6/+10 dB
+gmmk        press    pitch real 1910 Hz, here 2098 Hz (  1.6 st)   tone 5.3 dB   ring  2.7 dB   deepest keys real +13/+13, here +6/+5 dB
+gmmk        release  pitch real 1877 Hz, here 1546 Hz ( -3.4 st)   tone 7.1 dB   ring  2.9 dB   deepest keys real +14/+14, here +11/+14 dB
+nuphy       press    pitch real 2654 Hz, here 2228 Hz ( -3.0 st)   tone 6.9 dB   ring 10.4 dB   deepest keys real +18/+20, here +5/+5 dB
+nuphy       release  pitch real 2258 Hz, here 1789 Hz ( -4.0 st)   tone 5.0 dB   ring  7.3 dB   deepest keys real +24/+22, here +3/+5 dB
+annepro     press    pitch real 2639 Hz, here 2750 Hz (  0.7 st)   tone 3.3 dB   ring  1.9 dB   deepest keys real +7/+7, here +5/+5 dB
+annepro     release  pitch real 2168 Hz, here 2206 Hz (  0.3 st)   tone 4.3 dB   ring  1.6 dB   deepest keys real +11/+6, here +7/+6 dB
+cherryblue  press    pitch real 2297 Hz, here 2556 Hz (  1.8 st)   tone 3.4 dB   ring  2.4 dB   deepest keys real +4/+7, here +4/+6 dB
+cherryblue  release  pitch real 2338 Hz, here 2493 Hz (  1.1 st)   tone 5.2 dB   ring  4.3 dB   deepest keys real +6/+10, here +7/+6 dB
+yellowlubed press    pitch real 1741 Hz, here 2284 Hz (  4.7 st)   tone 5.6 dB   ring  1.0 dB   deepest keys real +11/+11, here +3/+5 dB
+yellowlubed release  pitch real 1498 Hz, here 1791 Hz (  3.1 st)   tone 6.9 dB   ring  2.5 dB   deepest keys real +9/+9, here +11/+13 dB
+ok   tone   average 5.07 (limit 5.4)
+ok   pitch  average 3.08 (limit 3.8)
+ok   ring   average 4.58 (limit 5.1)
+ok   deepA  average 4.97 (limit 5.6)
+ok   deepB  average 4.48 (limit 5)
+
+== fresh.ts passed
+ikki68      press    pitch real 2670 Hz, here 2172 Hz ( -3.6 st)   tone 4.6 dB   ring  3.5 dB   deepest keys real +4/+4, here +4/+4 dB
+ikki68      release  pitch real 2462 Hz, here 2039 Hz ( -3.3 st)   tone 3.0 dB   ring  2.5 dB   deepest keys real +7/+5, here +8/+11 dB
+fc660_top   press    pitch real 4287 Hz, here 2617 Hz ( -8.5 st)   tone 4.8 dB   ring  3.1 dB   deepest keys real +5/+5, here +3/+8 dB
+fc660_top   release  pitch real 3689 Hz, here 2562 Hz ( -6.3 st)   tone 4.3 dB   ring  1.3 dB   deepest keys real +9/+7, here +7/+8 dB
+fc660_front press    pitch real 2670 Hz, here 2617 Hz ( -0.3 st)   tone 3.5 dB   ring  2.3 dB   deepest keys real +7/+6, here +3/+8 dB
+fc660_front release  pitch real 2434 Hz, here 2562 Hz (  0.9 st)   tone 3.6 dB   ring  1.6 dB   deepest keys real +9/+5, here +7/+8 dB
+k95brown    press    pitch real 2716 Hz, here 2774 Hz (  0.4 st)   tone 6.1 dB   ring  8.8 dB   deepest keys real +11/+13, here +3/+2 dB
+k95brown    release  pitch real 2520 Hz, here 2623 Hz (  0.7 st)   tone 6.7 dB   ring  6.9 dB   deepest keys real +7/+9, here +3/+6 dB
+whitefox    press    pitch real 2654 Hz, here 2359 Hz ( -2.0 st)   tone 4.6 dB   ring  5.2 dB   deepest keys real +5/+5, here +3/+7 dB
+whitefox    release  pitch real 2520 Hz, here 2260 Hz ( -1.9 st)   tone 4.2 dB   ring  2.1 dB   deepest keys real +5/+6, here +5/+7 dB
+k2red       press    pitch real 1877 Hz, here 2210 Hz (  2.8 st)   tone 4.3 dB   ring  1.9 dB   deepest keys real +8/+5, here +7/+6 dB
+k2red       release  pitch real 1643 Hz, here 1629 Hz ( -0.2 st)   tone 2.5 dB   ring  1.4 dB   deepest keys real +12/+8, here +13/+15 dB
+miya        press    pitch real 1597 Hz, here 2597 Hz (  8.4 st)   tone 5.7 dB   ring  2.8 dB   deepest keys real +8/+4, here +4/+5 dB
+miya        release  pitch real 1692 Hz, here 2688 Hz (  8.0 st)   tone 5.5 dB   ring  1.9 dB   deepest keys real +8/+5, here +8/+8 dB
+ap2white    press    pitch real 2338 Hz, here 2361 Hz (  0.2 st)   tone 4.6 dB   ring  4.8 dB   deepest keys real +8/+5, here +5/+4 dB
+ap2white    release  pitch real 2095 Hz, here 2466 Hz (  2.8 st)   tone 4.1 dB   ring  3.8 dB   deepest keys real +7/+5, here +6/+4 dB
+fnatic      press    pitch real 2520 Hz, here 2943 Hz (  2.7 st)   tone 5.0 dB   ring  7.9 dB   deepest keys real +6/+4, here +2/+4 dB
+fnatic      release  pitch real 2406 Hz, here 2869 Hz (  3.0 st)   tone 3.4 dB   ring  7.9 dB   deepest keys real +4/+4, here +4/+6 dB
+ap2brown    press    pitch real 2107 Hz, here 2512 Hz (  3.0 st)   tone 6.1 dB   ring  4.6 dB   deepest keys real +6/+7, here +4/+5 dB
+ap2brown    release  pitch real 1910 Hz, here 2595 Hz (  5.3 st)   tone 5.2 dB   ring  2.6 dB   deepest keys real +6/+6, here +7/+8 dB
+one board, two microphone positions: tone 4.7 dB apart, pitch 8.2 st apart
+ok   tone   average 4.59 (limit 4.9)
+ok   pitch  average 3.22 (limit 3.6)
+ok   ring   average 3.85 (limit 4.3)
+ok   deepA  average 2.19 (limit 2.9)
+ok   deepB  average 2.73 (limit 2.9)
+
+== random.ts 0 4 400 passed
+shard 0: 100 builds, 2400 clips, errors 0, highest peak 0.50, build loudness -44.2..-32.0 dB, one-part change moves loudness by 0.1 dB on average, 1.2 at most (to or from a silent switch: 8.5), widest spread inside a build 8.0 dB
+
+== random.ts 1 4 400 passed
+shard 1: 100 builds, 2400 clips, errors 0, highest peak 0.50, build loudness -43.6..-31.5 dB, one-part change moves loudness by 0.2 dB on average, 1.9 at most (to or from a silent switch: 0.0), widest spread inside a build 8.0 dB
+
+== random.ts 2 4 400 passed
+shard 2: 100 builds, 2400 clips, errors 0, highest peak 0.50, build loudness -44.0..-30.8 dB, one-part change moves loudness by 0.1 dB on average, 1.6 at most (to or from a silent switch: 7.9), widest spread inside a build 8.0 dB
+
+== random.ts 3 4 400 passed
+shard 3: 100 builds, 2400 clips, errors 0, highest peak 0.50, build loudness -44.1..-31.1 dB, one-part change moves loudness by 0.1 dB on average, 2.2 at most (to or from a silent switch: 8.1), widest spread inside a build 8.0 dB

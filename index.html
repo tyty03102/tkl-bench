@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TKL Bench: build a keyboard and hear it</title>
+<meta name="description" content="Design a tenkeyless mechanical keyboard in 3D, swap every part, and type on it to hear how that build would sound.">
+<meta name="theme-color" content="#c3c6bf">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M3 29 6 5q.4-3 3.4-3h13.2q3 0 3.4 3l3 24z' fill='%23222a26'/><path d='M8.5 19 10 7q.2-1.5 1.7-1.5h8.6Q21.800 5.500 22 7l1.500 12z' fill='%23e3b341'/></svg>">
+</head>
+<body>
+<div id="stage" role="application" aria-label="3D keyboard. Click a key to press it. Drag the bench to turn the view."></div>
+<div id="tags" aria-hidden="true"></div>
+<header>
+  <h1>TKL Bench</h1>
+  <nav id="starters" aria-label="Starter builds"></nav>
+  <div class="tools">
+    <label class="vol"><span>Volume</span><input id="vol" type="range" min="0" max="1.6" step=".02" value="1"></label>
+    <button id="saved">My builds</button><button id="share" class="solid">Share</button><a href="./credits.html">Credits</a>
+  </div>
+</header>
+<aside id="layers" aria-label="Parts of this build"></aside>
+<aside id="panel" aria-label="Part options" hidden></aside>
+<footer>
+  <div class="ab" id="ab"></div>
+  <div class="type"><p id="typed" aria-live="off"></p><p id="status" role="status"></p></div>
+  <div class="acts"><button id="replay"></button><button id="boom" class="solid"></button></div>
+</footer>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<noscript>This page needs JavaScript for the 3D board and its sound.</noscript>
+<script type="module" src="./src/main.ts"></script>
+</body>
+</html>

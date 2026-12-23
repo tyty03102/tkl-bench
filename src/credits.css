@@ -1,0 +1,7 @@
+@import '@fontsource/barlow/latin-400.css';
+@import '@fontsource/barlow/latin-600.css';
+@import '@fontsource/barlow-semi-condensed/latin-600.css';
+body { margin: 0; background: #eff1eb; color: #222a26; font: 400 17px/1.55 Barlow, system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 22px 90px; }
+h1, h2 { font-family: 'Barlow Semi Condensed', Barlow, sans-serif; line-height: 1.1; } h1 { font-size: 42px; margin: 18px 0 14px; } h2 { font-size: 27px; margin: 42px 0 10px; }
+a { color: #2f6286; } .wrap { overflow-x: auto; } table { border-collapse: collapse; width: 100%; font-size: 16px; } th, td { text-align: left; vertical-align: top; padding: 9px 14px 9px 0; border-bottom: 1px solid #ccd1c8; } th { font-weight: 600; } :focus-visible { outline: 3px solid #2f6286; outline-offset: 2px; }

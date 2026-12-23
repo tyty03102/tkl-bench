@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credits and sources: TKL Bench</title>
+<link rel="stylesheet" href="./src/credits.css">
+</head>
+<body><main>
+<p><a href="./">Back to the bench</a></p>
+<h1>Credits and sources</h1>
+<p>Every recording here was published under a license that allows public reuse. Nothing is included on the strength of a code license alone.</p>
+
+<h2>Recordings</h2>
+<div class="wrap"><table>
+<tr><th>Used for</th><th>Source</th><th>License</th></tr>
+<tr><td>Cherry MX Black, Blue and Brown (ABS and PBT keycaps), Cherry MX Red (ABS), Everglide Crystal Purple, Everglide Oreo</td><td>Keyboard sounds from <a href="https://mechvibes.com">Mechvibes</a>, recorded by Hai Nguyen. <a href="https://github.com/hainguyents13/mechvibes/tree/7074575c7af03f9ea644e8fee3cdbd564b453a0f/soundpacks">Original files</a></td><td><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+<tr><td>Cherry MX Clear</td><td>humi74 on Freesound: <a href="https://freesound.org/s/412925/">412925</a>, <a href="https://freesound.org/s/412926/">412926</a></td><td><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></td></tr>
+</table></div>
+<p><b>Changes made:</b> cut into single key presses and releases, resampled to 48 kHz mono, trimmed, and matched in level. In the app they are reshaped again for each build, as described below. The MX Clear source has no large keys, so those borrow from the MX Brown recording.</p>
+
+<h2>Recordings used only to check the sound</h2>
+<p>These CC0 recordings from Freesound were compared with the results during development. They don't play in the app.</p>
+<ul>
+<li><a href="https://freesound.org/s/499773/">499773</a> by handygaber: Cherry MX Red board</li>
+<li><a href="https://freesound.org/s/628325/">628325</a> by ujonathan: Cherry MX Black board</li>
+<li><a href="https://freesound.org/s/583085/">583085</a> by IRF1010N: GMMK TKL, Gateron Red</li>
+<li><a href="https://freesound.org/s/686168/">686168</a> by redpanda69: NuPhy board, Gateron Baby Kangaroo</li>
+<li><a href="https://freesound.org/s/755222/">755222</a> by forfii: Anne Pro 2, Gateron Blue</li>
+<li><a href="https://freesound.org/s/382057/">382057</a> by EricsSoundschmiede: Cherry board, MX Blue</li>
+<li><a href="https://freesound.org/s/665075/">665075</a> by zrrion: Technics board, lubed Gateron Yellow</li>
+<li><a href="https://freesound.org/s/815614/">815614</a> by Techrul: aluminum 75% board</li>
+<li><a href="https://freesound.org/s/868632/">868632</a> and <a href="https://freesound.org/s/588650/">588650</a>: custom boards</li>
+<li><a href="https://freesound.org/s/709460/">709460</a> by Reina0613: ikki68 Aurora, hand-lubed brown switches</li>
+<li><a href="https://freesound.org/s/432432/">432432</a> by NickTHH: Corsair K95, MX Brown</li>
+<li><a href="https://freesound.org/s/546167/">546167</a> by grcekh: WhiteFox, Hako Violet</li>
+<li><a href="https://freesound.org/s/757638/">757638</a> by eclectic-kitty: Ducky x Varmilo Miya, brown switches</li>
+<li><a href="https://freesound.org/s/690394/">690394</a> by alextoes: Anne Pro 2, Kailh White</li>
+<li><a href="https://freesound.org/s/450281/">450281</a> and <a href="https://freesound.org/s/450282/">450282</a> by stu556: Leopold FC660M, MX Brown, from two microphone positions</li>
+</ul>
+<p>Two more were compared in the same way and are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Only measurements of them are used.</p>
+<ul>
+<li><a href="https://freesound.org/s/569913/">569913</a> by BlueMax435: Keychron K2, Gateron Red</li>
+<li><a href="https://zenodo.org/records/17536616">Keystroke Audio Recordings (Fnatic Gear Rush, Anne Pro 2)</a> by Michał Rzemieniuk</li>
+</ul>
+
+<h2>How the sound is made</h2>
+<p>Each key press starts as a recording of a real switch. The app splits it into frequency bands, then changes the level and decay of each band by the difference your parts would make against the board it was recorded on. Plate, case, cavity and desk vibrations are calculated from each material's stiffness, density and damping, and added on top. Spring noise and scratch are the ones in the recording, turned up or down by the switch, lube and films you choose. Stabilizer rattle is added on the big keys. The results were checked, and partly tuned, against recordings of ten real keyboards. Nine more that played no part in the tuning were then compared: on average they differ from the closest build here by about 4.6 dB in tone. One of them, recorded from two microphone positions, differs from itself by 4.7 dB.</p>
+<p><b>Recorded</b> means you hear that switch. <b>Modeled</b> means no recording with a clear license turned up, so the sound is worked out from the switch's materials, spring and travel, starting from the closest recorded switch. In a blind check on the recorded switches, modeled ones came within about 4 semitones in pitch, 2 dB in brightness and 4 ms in decay (medians). Two real recordings of the same switch on different boards differ by about as much.</p>
+<p>The boards behind the Mechvibes recordings aren't documented beyond their keycap plastic. The app assumes a plastic tray-mount board with a steel plate and thin OEM caps. Treat the result as a good preview, not a measurement of a specific product.</p>
+
+<h2>Switch specifications</h2>
+<p>Forces, travel and housing materials come from makers' and shops' published figures, checked mainly through the <a href="https://kbd.news/">kbd.news</a> switch index. Values marked "est." weren't published and are estimates.</p>
+
+<h2>Prices</h2>
+<p>Prices are rough US figures for a tenkeyless board, read from keyboard shops' own pages on 23 December 2026, before tax and shipping. A few parts aren't sold on their own, such as a plain ABS or mahogany case, a steel plate, or POM caps in tall profiles. Those are estimates from the nearest thing that is.</p>
+
+<h2>3D models, type and code</h2>
+<ul>
+<li>The keyboard, materials and textures are generated by this site's own code. No outside 3D models or images are used.</li>
+<li>Barlow and Barlow Semi Condensed by Jeremy Tribby, <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>.</li>
+<li><a href="https://threejs.org/">three.js</a>, MIT License.</li>
+<li><a href="./licenses.txt">Full license texts</a></li>
+</ul>
+
+<h2>Looked at and left out</h2>
+<ul>
+<li><b>kbsim</b>: its code is MIT, but its <a href="https://github.com/tplai/kbsim/issues/22#issuecomment-972565156">author says</a> the audio was taken from other people's sound tests, so the rights to it are unclear.</li>
+<li><b>Community Mechvibes packs</b>, including MX Red with PBT keycaps: not covered by the license on the built-in packs.</li>
+<li><a href="https://freesound.org/s/713452/">713452</a> by MaroonSounds: a non-commercial license.</li>
+<li>Any other recording without a stated license.</li>
+</ul>
+
+<h2>Names</h2>
+<p>Switch and maker names identify real products and belong to their owners. This site isn't affiliated with or endorsed by any of them.</p>
+</main></body></html>
